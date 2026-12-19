@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">اسکنر کارنگار</string>
+    <string name="app_subtitle">دریافت آفلاین پشتیبان و گزارش (KGD1 / KGB2)</string>
+    <string name="action_reset">اسکن جدید</string>
+    <string name="action_enter_password">وارد کردن رمز پشتیبان</string>
+    <string name="action_save_file">ذخیره فایل JSON</string>
+    <string name="action_unlock">باز کردن</string>
+    <string name="action_cancel">لغو</string>
+    <string name="torch_on">چراغ قوه</string>
+    <string name="torch_off">خاموش کردن نور</string>
+    <string name="password_dialog_title">رمز فایل پشتیبان</string>
+    <string name="password_dialog_message">رمز تعیین‌شده هنگام ساخت پشتیبان را وارد کنید:</string>
+    <string name="password_hint">رمز عبور</string>
+    <string name="permission_title">نیاز به دسترسی دوربین</string>
+    <string name="permission_desc">برای اسکن کدهای QR کارنگار (کاملاً آفلاین و بدون نیاز به اینترنت)، دسترسی به دوربین الزامی است.</string>
+    <string name="permission_button">تأیید دسترسی دوربین</string>
+</resources>

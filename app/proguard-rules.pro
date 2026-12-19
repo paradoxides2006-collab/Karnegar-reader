@@ -1,0 +1,2 @@
+-keep class ir.karnegar.qr.** { *; }
+-keep class org.brotli.dec.** { *; }
